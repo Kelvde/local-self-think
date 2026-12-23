@@ -1,0 +1,77 @@
+{
+  "name": "local-self-think",
+  "version": "0.8.1",
+  "type": "module",
+  "main": "lib/index.js",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.1-rc.2 <0.3.0-0 || >=0.3.0-alpha.1 <0.4.0-0"
+  },
+  "dshGo": {
+    "v": 1,
+    "title": {
+      "zh": "自省",
+      "en": "Self-Think"
+    },
+    "icon": "lightbulb",
+    "wants": [
+      "message"
+    ],
+    "contributes": {
+      "composer.actions": [
+        {
+          "id": "think",
+          "label": {
+            "zh": "深想",
+            "en": "Deep Think"
+          },
+          "icon": "lightbulb"
+        },
+        {
+          "id": "longthink",
+          "label": {
+            "zh": "长考",
+            "en": "Long Think"
+          },
+          "icon": "clock"
+        }
+      ],
+      "message.actions": [
+        {
+          "id": "review",
+          "label": {
+            "zh": "自省",
+            "en": "Reflect"
+          },
+          "icon": "refresh"
+        }
+      ],
+      "panels": [
+        {
+          "id": "guide",
+          "title": {
+            "zh": "自省用法",
+            "en": "Self-Think Guide"
+          },
+          "icon": "lightbulb",
+          "placement": [
+            "chat.panel",
+            "session.tab",
+            "features"
+          ]
+        }
+      ],
+      "composer.strip": [
+        {
+          "id": "status",
+          "icon": "lightbulb",
+          "panel": "guide"
+        }
+      ]
+    }
+  }
+}
